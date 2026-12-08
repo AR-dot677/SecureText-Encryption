@@ -1,0 +1,21 @@
+BEGIN
+
+SET message = "Hello"
+
+SET Secret key = 5
+
+SET encrypted each letter in message
+
+SET encrypted letter = ASCII and XOR secret key
+
+ADD encrypted letter to encrypted message
+
+END FOR
+
+DISPLAY original message
+
+DISPLAY secret key
+
+DISPLAY encrypted message
+
+END
